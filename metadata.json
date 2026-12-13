@@ -1,0 +1,6 @@
+{
+  "name": "KasKita – Sistem Pengelolaan Kas Kelas dan Organisasi",
+  "description": "Aplikasi pengelolaan kas kelas dan organisasi untuk bendahara: pencatatan anggota, iuran rutin, pembayaran, tunggakan, pemasukan-pengeluaran, serta laporan keuangan PDF dan Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
